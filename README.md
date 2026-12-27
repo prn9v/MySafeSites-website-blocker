@@ -136,7 +136,6 @@ GET /api/blocklist
 ---
 
 
-## A nice Website for web browser security
 
 ## 🔐 Security Philosophy
 
