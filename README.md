@@ -135,6 +135,9 @@ GET /api/blocklist
 
 ---
 
+
+## A nice Website for web browser security
+
 ## 🔐 Security Philosophy
 
 * Minimal data collection (URL only)
