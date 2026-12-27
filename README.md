@@ -232,6 +232,15 @@ MIT License
 
 Built by **@prn9v**
 
+## 🚀 Currently Leveling Up
+
+- Advanced Data Structures & Algorithms
+- System Design and Distributed Systems
+- Java, Spring Boot & Microservices
+- Backend Engineering with NestJS
+- Generative AI, RAG & AI Agents
+- Cloud Infrastructure and DevOps
+
 ---
 
 ## 💡 Vision
