@@ -80,7 +80,7 @@ export async function POST(req) {
     // ── 3. Verify password ───────────────────────────
     const isValid = await bcrypt.compare(password, user.password);
 
-    if (!isValid) {
+    if (isValid) {
       return NextResponse.json(
         { error: "Invalid credentials" },
         { status: 401 },
